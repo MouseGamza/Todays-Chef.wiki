@@ -10,7 +10,6 @@
   - [📑 API Docs](https://github.com/MouseGamza/Todays-Chef/wiki/API-Docs)
 
 - **🌀 Flow Chart**
-    - [🎏 Component Architecture](https://github.com/MouseGamza/Todays-Chef/wiki/Flow-Chart#-component-architecture)
     - [🙉 Client](https://github.com/MouseGamza/Todays-Chef/wiki/Flow-Chart#-client-flow-%EB%B0%94%EB%A1%9C%EA%B0%80%EA%B8%B0)
     - [🙈 Server](https://github.com/MouseGamza/Todays-Chef/wiki/Flow-Chart#-server-flow-%EB%B0%94%EB%A1%9C%EA%B0%80%EA%B8%B0)
     - [💻 Deploy](https://github.com/MouseGamza/Todays-Chef/wiki/Flow-Chart#-deploy-flow-%EB%B0%94%EB%A1%9C%EA%B0%80%EA%B8%B0)
