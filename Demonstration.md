@@ -35,3 +35,4 @@
 ![셰프_정보_수정](https://user-images.githubusercontent.com/68525857/147209956-a60e01b1-2720-491d-8245-ad94172fc2a5.gif)
 
 ### 셰프 자기소개 수정하기
+![셰프_자기소개_수정](https://user-images.githubusercontent.com/68525857/147210292-9b9ff2c4-e4b2-4061-a693-80fdedd4745c.gif)
