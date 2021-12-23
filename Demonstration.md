@@ -15,6 +15,13 @@
 ![예약_성공_결제](https://user-images.githubusercontent.com/68525857/147199780-3306bf83-0612-43ae-bdbc-1e0a813424c7.gif)
 
 ##  my page - user
+### 예약 영수증 보기
+![영수증_초반](https://user-images.githubusercontent.com/68525857/147204307-57071443-8c7c-46a9-abbb-6a4df915191a.gif)
+### 예약 취소하기
+![예약_취소](https://user-images.githubusercontent.com/68525857/147200936-94d0630b-60a6-43da-9c29-a2d9d8ad14da.gif)
+### 리뷰 실패 (예약 날짜 이후에만 작성 가능)
+![리뷰_날짜실패](https://user-images.githubusercontent.com/68525857/147201040-1d60b00e-35a2-45f0-a0dd-d315b9f7da79.gif)
+### 리뷰 작성
 
 ##  my page - admin
 
