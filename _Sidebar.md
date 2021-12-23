@@ -13,9 +13,9 @@
   - [🍱 Flow Chart - Deploy](https://github.com/MouseGamza/Todays-Chef/wiki/Flow-Chart#-deploy-flow-%EB%B0%94%EB%A1%9C%EA%B0%80%EA%B8%B0)
 
 - **🥪 Demonstration**
-  - [🍇 Main, FindChef page](https://github.com/MouseGamza/Todays-Chef/wiki/Demonstration#-Main-page-%EB%B0%94%EB%A1%9C%EA%B0%80%EA%B8%B0)
-  - [🍓 ChefInfo page](https://github.com/MouseGamza/Todays-Chef/wiki/Demonstration#-ChefInfo-page-%EB%B0%94%EB%A1%9C%EA%B0%80%EA%B8%B0)
-  - [🍒 Reservation page](https://github.com/MouseGamza/Todays-Chef/wiki/Demonstration)
+  - [🍇 Main, FindChef page](https://github.com/MouseGamza/Todays-Chef/wiki/Demonstration#-main-page)
+  - [🍓 ChefInfo page](https://github.com/MouseGamza/Todays-Chef/wiki/Demonstration#-chefinfo-page)
+  - [🍒 Reservation page](https://github.com/MouseGamza/Todays-Chef/wiki/Demonstration#-)
   - [🥑 Mypage - user](https://github.com/MouseGamza/Todays-Chef/wiki/Demonstration)
   - [🍍 Mypage - chef](https://github.com/MouseGamza/Todays-Chef/wiki/Demonstration)
   - [🍋 Mypage - admin](https://github.com/MouseGamza/Todays-Chef/wiki/Demonstration)
