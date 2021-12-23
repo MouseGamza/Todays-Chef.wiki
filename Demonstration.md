@@ -26,3 +26,12 @@
 ##  my page - admin
 
 ##  my page - chef
+### 예약 확인하기
+![mypage_chef_reservation](https://user-images.githubusercontent.com/68525857/147209700-839e5a1d-84a1-4096-abfb-bdd136722827.gif)
+
+### 코스 작성하기
+
+### 코스 정보 수정하기
+![셰프_정보_수정](https://user-images.githubusercontent.com/68525857/147209956-a60e01b1-2720-491d-8245-ad94172fc2a5.gif)
+
+### 셰프 자기소개 수정하기
