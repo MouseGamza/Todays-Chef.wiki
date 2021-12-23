@@ -15,7 +15,7 @@
 - **🥪 Demonstration**
   - [🍇 Main, FindChef page](https://github.com/MouseGamza/Todays-Chef/wiki/Demonstration#-main-page)
   - [🍓 ChefInfo page](https://github.com/MouseGamza/Todays-Chef/wiki/Demonstration#-chefinfo-page)
-  - [🍒 Reservation page](https://github.com/MouseGamza/Todays-Chef/wiki/Demonstration#-)
-  - [🥑 Mypage - user](https://github.com/MouseGamza/Todays-Chef/wiki/Demonstration)
-  - [🍍 Mypage - chef](https://github.com/MouseGamza/Todays-Chef/wiki/Demonstration)
-  - [🍋 Mypage - admin](https://github.com/MouseGamza/Todays-Chef/wiki/Demonstration)
+  - [🍒 Reservation page](https://github.com/MouseGamza/Todays-Chef/wiki/Demonstration#-reservation-page)
+  - [🥑 Mypage - user](https://github.com/MouseGamza/Todays-Chef/wiki/Demonstration#-my-page---user)
+  - [🍍 Mypage - chef](https://github.com/MouseGamza/Todays-Chef/wiki/Demonstration#-my-page---chef)
+  - [🍋 Mypage - admin](https://github.com/MouseGamza/Todays-Chef/wiki/Demonstration#-my-page---admin)
