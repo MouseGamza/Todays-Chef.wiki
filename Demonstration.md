@@ -11,8 +11,11 @@
 ### 예약 내용 입력
 ![예약_성공_입력](https://user-images.githubusercontent.com/68525857/147199774-d047b9c3-6ec5-4d06-882f-b05d82c2ff39.gif)
 
-### 예약 결제 및 확인
+### 예약 결제 및 확인 (웹)
 ![예약_성공_결제](https://user-images.githubusercontent.com/68525857/147199780-3306bf83-0612-43ae-bdbc-1e0a813424c7.gif)
+
+### 예약 결제 및 확인 (모바일)
+![핸드폰결제](https://user-images.githubusercontent.com/68525857/147328107-c24f79c0-50ed-4ebb-84b8-b106446fa1a1.gif)
 
 ##  my page - user
 ### 예약 영수증 보기
@@ -30,6 +33,7 @@
 ![mypage_chef_reservation](https://user-images.githubusercontent.com/68525857/147209700-839e5a1d-84a1-4096-abfb-bdd136722827.gif)
 
 ### 코스 작성하기
+![셰프_코스작성](https://user-images.githubusercontent.com/68525857/147328142-4e551a05-a6d9-4ef1-aa4b-874afae60148.gif)
 
 ### 코스 정보 수정하기
 ![셰프_정보_수정](https://user-images.githubusercontent.com/68525857/147209956-a60e01b1-2720-491d-8245-ad94172fc2a5.gif)
