@@ -1,8 +1,10 @@
 ##  Main page
 
 ##  FindChef page
+![Cuisine별 셰프 분류](https://im2.ezgif.com/tmp/ezgif-2-1caadba14b.gif)
 
 ##  ChefInfo page
+![셰프인포_확인](https://im2.ezgif.com/tmp/ezgif-2-ba7bec3739.gif)
 
 ##  Reservation page
 ### 예약 정보 기입 시 유효성 검사
@@ -27,8 +29,19 @@
 ### 리뷰 작성
 
 ##  my page - admin
+### 셰프 승인하기
+![adminPage_bechef_승인](https://im2.ezgif.com/tmp/ezgif-2-efc6d74159.gif)
+
+### 셰프 관리하기
+![adminPage_셰프관리](https://im2.ezgif.com/tmp/ezgif-2-74bdaaa701.gif)
+
+### 리뷰 관리하기
+![adminPage_리뷰관리](https://im2.ezgif.com/tmp/ezgif-2-96d028fe24.gif)
 
 ##  my page - chef
+### 셰프 되기전 서류 제출하기
+![bechef](https://im2.ezgif.com/tmp/ezgif-2-c089be5614.gif)
+
 ### 예약 확인하기
 ![mypage_chef_reservation](https://user-images.githubusercontent.com/68525857/147209700-839e5a1d-84a1-4096-abfb-bdd136722827.gif)
 
