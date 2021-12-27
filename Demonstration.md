@@ -1,7 +1,7 @@
 ##  Main page
 
 ##  FindChef page
-![Cuisine별 셰프 분류](https://im2.ezgif.com/tmp/ezgif-2-1caadba14b.gif)
+![Cuisine별 셰프 분류](https://cdn.discordapp.com/attachments/901328944861675531/924853629213630464/findChef.gif)
 
 ##  ChefInfo page
 ![셰프인포_확인](https://im2.ezgif.com/tmp/ezgif-2-ba7bec3739.gif)
@@ -27,20 +27,21 @@
 ### 리뷰 실패 (예약 날짜 이후에만 작성 가능)
 ![리뷰_날짜실패](https://user-images.githubusercontent.com/68525857/147201040-1d60b00e-35a2-45f0-a0dd-d315b9f7da79.gif)
 ### 리뷰 작성
+![리뷰_쓰기](https://cdn.discordapp.com/attachments/901328944861675531/924853631231098940/c98cf8ef0a43c356.gif)
 
 ##  my page - admin
 ### 셰프 승인하기
-![adminPage_bechef_승인](https://im2.ezgif.com/tmp/ezgif-2-efc6d74159.gif)
+![adminPage_bechef_승인](https://cdn.discordapp.com/attachments/901328944861675531/924853629863755836/adminpage.gif)
 
 ### 셰프 관리하기
-![adminPage_셰프관리](https://im2.ezgif.com/tmp/ezgif-2-74bdaaa701.gif)
+![adminPage_셰프관리](https://cdn.discordapp.com/attachments/901328944861675531/924853630392221756/42f5676bafb72e95.gif)
 
 ### 리뷰 관리하기
-![adminPage_리뷰관리](https://im2.ezgif.com/tmp/ezgif-2-96d028fe24.gif)
+![adminPage_리뷰관리](https://cdn.discordapp.com/attachments/901328944861675531/924853630740353065/444a9e08091b7c82.gif)
 
 ##  my page - chef
 ### 셰프 되기전 서류 제출하기
-![bechef](https://im2.ezgif.com/tmp/ezgif-2-c089be5614.gif)
+![bechef](https://cdn.discordapp.com/attachments/901328944861675531/924853629477859369/bechef_.gif)
 
 ### 예약 확인하기
 ![mypage_chef_reservation](https://user-images.githubusercontent.com/68525857/147209700-839e5a1d-84a1-4096-abfb-bdd136722827.gif)
