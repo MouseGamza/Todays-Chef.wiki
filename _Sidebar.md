@@ -9,8 +9,6 @@
   - [🍟 Wireframe](https://github.com/MouseGamza/Todays-Chef/wiki/Wireframe)
   - [🍕 API Docs](https://github.com/MouseGamza/Todays-Chef/wiki/API-Docs)
   - [🍝 Flow Chart - Client](https://github.com/MouseGamza/Todays-Chef/wiki/Flow-Chart#client-flow-%EB%B0%94%EB%A1%9C%EA%B0%80%EA%B8%B0)
-  - [🧁 Flow Chart - Server](https://github.com/MouseGamza/Todays-Chef/wiki/Flow-Chart#server-flow-%EB%B0%94%EB%A1%9C%EA%B0%80%EA%B8%B0)
-  - [🍱 Flow Chart - Deploy](https://github.com/MouseGamza/Todays-Chef/wiki/Flow-Chart#deploy-flow-%EB%B0%94%EB%A1%9C%EA%B0%80%EA%B8%B0)
 
 - **🥪 Demonstration**
   - [🍇 Main, FindChef page](https://github.com/MouseGamza/Todays-Chef/wiki/Demonstration#main-page)
