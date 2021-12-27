@@ -1,4 +1,5 @@
 ##  Main page
+![전체 화면](https://user-images.githubusercontent.com/68525857/147441890-5526cb10-5bdf-4877-8e5c-205cde85b05b.gif)
 
 ##  FindChef page
 ![Cuisine별 셰프 분류](https://cdn.discordapp.com/attachments/901328944861675531/924853629213630464/findChef.gif)
