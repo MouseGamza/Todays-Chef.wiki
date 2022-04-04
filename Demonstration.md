@@ -5,7 +5,7 @@
 ![Cuisine별 셰프 분류](https://cdn.discordapp.com/attachments/901328944861675531/924853629213630464/findChef.gif)
 
 ##  ChefInfo page
-![셰프인포_확인](https://im2.ezgif.com/tmp/ezgif-2-ba7bec3739.gif)
+![셰프인포_확인](https://cdn.discordapp.com/attachments/901328944861675531/960364216005562398/ezgif-4-be023e999e.gif)
 
 ##  Reservation page
 ### 예약 정보 기입 시 유효성 검사
